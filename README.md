@@ -1,4 +1,4 @@
-# ¡Hola! Soy Freddy 👋
+# ¡Hola! Soy Freddy 
 
 ### Sobre mí
 ¡Bienvenido a mi perfil! Soy un **desarrollador en formación** apasionado por la tecnología. Mi propósito en GitHub es documentar mi camino de aprendizaje, compartir mis proyectos iniciales y conectar con la comunidad dev.
